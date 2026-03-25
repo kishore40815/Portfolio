@@ -33,3 +33,4 @@ A clean, responsive personal portfolio built with React + Vite using a restraine
 ## Notes
 - Uses controlled palette: Sunset Orange primary, Neon Blue secondary, Dark minimal background.
 - Cursor effects, parallax, and gallery/showcase sections are removed.
+# Portfolio
